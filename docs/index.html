@@ -62,6 +62,15 @@
     table td{display:block;border:none;padding:.18em 0}
     table td::before{content:attr(data-label);display:block;font-size:.78rem;letter-spacing:.07em;color:var(--muted)}
   }
+  /* The night scheme (Style of Record, ruled 2027-01-02): page chrome
+     only, mapped by role. The specimens — palette swatches, the border
+     plate, the sort snippets, the artwork — keep their true colours;
+     they are inline or images and are not touched by these tokens. */
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#171009; --tile:#241a12; --ink:#f7f1e1; --muted:#b39b72; --border:#8a7a58;
+    }
+  }
 </style>
 <link rel="stylesheet" href="https://robertmcatee.net/assets/estate/estate.css">
 <script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
@@ -100,7 +109,7 @@
       <tr><td data-label=""><span class="sw" style="background:#BC8A4A"></span></td><td data-label="Colour">Or</td><td data-label="Value">#BC8A4A, sampled</td><td data-label="Where">The arms&rsquo; gold — edges and outlines in paint, the ribbon&rsquo;s letters, rules on the web</td></tr>
       <tr><td data-label=""><span class="sw" style="background:#525D1D"></span></td><td data-label="Colour">Leaf green</td><td data-label="Value">#525D1D, sampled</td><td data-label="Where">Tobacco leaf, deep shade</td></tr>
       <tr><td data-label=""><span class="sw" style="background:#D98F6F"></span></td><td data-label="Colour">Trumpet pink</td><td data-label="Value">#D98F6F, sampled</td><td data-label="Where">Nicotiana blossom, shaded face</td></tr>
-      <tr><td colspan="4" style="font-size:11px;letter-spacing:.16em;color:#7a6a55;padding-top:10px">IN THE RECORD</td></tr>
+      <tr><td colspan="4" style="font-size:11px;letter-spacing:.16em;color:var(--muted);padding-top:10px">IN THE RECORD</td></tr>
       <tr><td data-label=""><span class="sw" style="background:#f7f1e1"></span></td><td data-label="Colour">Record paper</td><td data-label="Value">#f7f1e1</td><td data-label="Where">The Record register&rsquo;s ground</td></tr>
       <tr><td data-label=""><span class="sw" style="background:#fdfaf1"></span></td><td data-label="Colour">Record tile</td><td data-label="Value">#fdfaf1</td><td data-label="Where">Cards and tiles on the paper</td></tr>
       <tr><td data-label=""><span class="sw" style="background:#33241a"></span></td><td data-label="Colour">Record ink</td><td data-label="Value">#33241a</td><td data-label="Where">Text in the Record register</td></tr>
